@@ -57,6 +57,10 @@ Core analysis compared ride volume, average ride length, day-of-week and hour-of
    Focus conversion campaigns or temporary membership offers at high-volume casual stations, particularly tourist and waterfront locations. These are the places where casual riders are already starting longer leisure trips.
 
 ## Dashboard
+
+![Dashboard Summary](dashboard_summary.png)
+![Hour Detail](dashboard_hour_detail.png)
+
 An interactive Power BI dashboard was built from pre-aggregated summary tables to keep performance high. The main page includes:
 - KPI cards for total rides, weighted average ride length, and weekend ride percentage
 - A line chart of average ride length by day of week (Monday–Sunday) with member vs. casual comparison and markers
